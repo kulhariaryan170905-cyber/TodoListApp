@@ -70,7 +70,7 @@ ViewBinding is used to access UI elements conveniently and safely.
 
 - **Team Member 1:** Aryan Kulhari (0681)
 - **Team Member 2:** Vishal Bijarniya (0367)
-- **Course:** BCA
+- **Course:** Mobile Application Development
 - **Semester:** SEM 5th
 
 
