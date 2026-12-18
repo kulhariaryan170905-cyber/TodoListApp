@@ -68,9 +68,9 @@ ViewBinding is used to access UI elements conveniently and safely.
 
 ## Team
 
-- **Team Member 1:** Name (Roll Number)
-- **Team Member 2:** Name (Roll Number)
-- **Course:** Course Name
-- **Semester:** Semester Number
-- **Submission Date:** DD-MM-YYYY
+- **Team Member 1:** Aryan Kulhari (0681)
+- **Team Member 2:** Vishal Bijarniya (0367)
+- **Course:** BCA
+- **Semester:** SEM 5th
+
 
